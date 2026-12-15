@@ -1,0 +1,4 @@
+interface:
+  display_name: "STEP 机械工程图"
+  short_description: "从 STEP 零件或装配体生成机械工程图，核对剖视、尺寸及 PDF 和 DXF"
+  default_prompt: "使用 $step-engineering-drawings 把附件中的 STEP 转成机械工程图，按源几何完成标注、逐视图复核并交付 PDF 和 DXF。"
